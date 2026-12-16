@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hipotermia</title>
+  <meta name="description" content="Material de estudo sobre hipotermia: 30 perguntas com explicações.">
+  <meta name="theme-color" content="#0b3d6e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Hipotermia">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app">
+
+    <!-- TELA INICIAL -->
+    <main id="tela-inicio" class="tela" aria-labelledby="titulo-app">
+      <header class="cabecalho">
+        <img src="icons/icon-192.png" alt="" class="logo" width="88" height="88">
+        <h1 id="titulo-app">Hipotermia</h1>
+        <p class="subtitulo">Material de estudo</p>
+      </header>
+
+      <section class="progresso" aria-live="polite">
+        <div class="progresso-texto">
+          <span id="progresso-rotulo">Progresso da rodada</span>
+          <strong id="progresso-valor">0 de 30</strong>
+        </div>
+        <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" id="barra-progresso">
+          <div class="barra-preenchida" id="barra-preenchida"></div>
+        </div>
+      </section>
+
+      <div class="acoes">
+        <button id="btn-estudar" class="btn btn-principal" type="button">Estudar</button>
+        <button id="btn-reforco" class="btn btn-reforco" type="button">Reforço <span id="reforco-contagem" class="selo">0</span></button>
+        <p id="reforco-nota" class="nota">Quando você errar ou marcar “Não tenho certeza”, a pergunta aparece aqui para revisar.</p>
+      </div>
+
+      <div class="acoes-secundarias">
+        <button id="btn-recomecar" class="btn btn-texto" type="button">Recomeçar</button>
+        <button id="btn-instalar" class="btn btn-instalar" type="button" hidden>Instalar app</button>
+      </div>
+
+      <footer class="rodape">
+        <button id="btn-creditos" class="link" type="button">Créditos</button>
+      </footer>
+    </main>
+
+    <!-- TELA DE PERGUNTA -->
+    <main id="tela-pergunta" class="tela" hidden>
+      <header class="topo-quiz">
+        <button id="btn-voltar" class="btn btn-icone" type="button" aria-label="Voltar ao início">←</button>
+        <div class="topo-info">
+          <span id="modo-rotulo" class="modo">Estudo</span>
+          <span id="quiz-progresso" class="quiz-progresso">0 de 30 concluídas</span>
+        </div>
+      </header>
+      <div class="barra barra-fina" aria-hidden="true"><div class="barra-preenchida" id="quiz-barra"></div></div>
+
+      <section class="cartao-pergunta">
+        <p id="pergunta-tema" class="tema"></p>
+        <h2 id="pergunta-texto" class="pergunta"></h2>
+        <div id="alternativas" class="alternativas"></div>
+        <button id="btn-nao-sei" class="btn btn-nao-sei" type="button">Não tenho certeza</button>
+      </section>
+
+      <section id="retorno" class="retorno" hidden aria-live="polite">
+        <p id="retorno-titulo" class="retorno-titulo"></p>
+        <p id="retorno-resposta" class="retorno-resposta"></p>
+        <p id="retorno-explicacao" class="retorno-explicacao"></p>
+        <p id="retorno-extra" class="retorno-extra"></p>
+        <button id="btn-proxima" class="btn btn-principal" type="button">Próxima</button>
+      </section>
+    </main>
+
+    <!-- TELA FINAL -->
+    <main id="tela-fim" class="tela tela-fim" hidden>
+      <div class="fim-icone" aria-hidden="true">❄️</div>
+      <h2 id="fim-titulo">Rodada concluída!</h2>
+      <p id="fim-texto" class="fim-texto"></p>
+      <div class="acoes">
+        <button id="btn-estudar-de-novo" class="btn btn-principal" type="button">Estudar de novo</button>
+        <button id="btn-fim-reforco" class="btn btn-reforco" type="button" hidden>Ir para o Reforço</button>
+        <button id="btn-fim-inicio" class="btn btn-texto" type="button">Voltar ao início</button>
+      </div>
+    </main>
+
+    <!-- CRÉDITOS -->
+    <main id="tela-creditos" class="tela" hidden>
+      <header class="topo-quiz">
+        <button id="btn-creditos-voltar" class="btn btn-icone" type="button" aria-label="Voltar ao início">←</button>
+        <div class="topo-info"><span class="modo">Créditos</span></div>
+      </header>
+      <section class="cartao creditos">
+        <h2>Hipotermia</h2>
+        <p class="credito-nome">Sgt. Israel Pinheiro</p>
+        <p class="credito-contato">Feedback ou bugs entrar em contato com:</p>
+        <p><a id="link-whatsapp" href="https://wa.me/5544988507754" target="_blank" rel="noopener">WhatsApp (44) 98850-7754</a></p>
+        <p><a id="link-email" href="mailto:yudaitoryu@gmail.com">yudaitoryu@gmail.com</a></p>
+        <p class="aviso">Este conteúdo é material de estudo e não substitui o treinamento nem os protocolos oficiais.</p>
+        <details class="fontes">
+          <summary>Fontes do conteúdo</summary>
+          <ul id="lista-fontes"></ul>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <!-- CONFIRMAÇÃO DE RECOMEÇAR -->
+  <div id="modal-recomecar" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="recomecar-titulo">
+    <div class="modal-caixa">
+      <h2 id="recomecar-titulo">Recomeçar?</h2>
+      <p>A rodada atual será apagada e uma nova rodada com as 30 perguntas, em nova ordem, será preparada. As perguntas do Reforço continuam guardadas.</p>
+      <div class="modal-acoes">
+        <button id="btn-recomecar-nao" class="btn btn-texto" type="button">Cancelar</button>
+        <button id="btn-recomecar-sim" class="btn btn-principal" type="button">Recomeçar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TUTORIAL DE INSTALAÇÃO -->
+  <div id="modal-instalar" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="instalar-titulo">
+    <div class="modal-caixa">
+      <h2 id="instalar-titulo">Como instalar o app</h2>
+      <div class="tutorial">
+        <h3>Chrome ou Samsung Internet (Android)</h3>
+        <p>Toque no menu <strong>⋮</strong> e depois em <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>. No Samsung Internet, também pode ser pelo menu <strong>≡</strong> → <strong>Adicionar página a</strong> → <strong>Tela inicial</strong>.</p>
+        <h3>Firefox (Android)</h3>
+        <p>Toque no menu <strong>⋮</strong> e depois em <strong>Instalar</strong> ou <strong>Adicionar à tela inicial</strong>.</p>
+        <h3>iPhone (Safari)</h3>
+        <p>Toque em <strong>Compartilhar</strong> (o quadrado com a seta para cima) e depois em <strong>Adicionar à Tela de Início</strong>.</p>
+        <h3>Computador</h3>
+        <p>No Chrome ou Edge, clique no ícone de instalar na barra de endereço ou no menu <strong>⋮</strong> → <strong>Instalar Hipotermia</strong>.</p>
+      </div>
+      <div class="modal-acoes">
+        <button id="btn-instalar-fechar" class="btn btn-principal" type="button">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

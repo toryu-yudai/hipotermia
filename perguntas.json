@@ -1,0 +1,570 @@
+{
+  "titulo": "Hipotermia",
+  "versao": "1.0",
+  "fontes": [
+    {
+      "id": "WMS2019",
+      "ref": "Dow J. et al. Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update. Wilderness & Environmental Medicine, 2019; 30(4S): S47–S69.",
+      "url": "https://www.wemjournal.org/article/S1080-6032(19)30128-1/fulltext"
+    },
+    {
+      "id": "ERC2021",
+      "ref": "Lott C. et al. European Resuscitation Council Guidelines 2021: Cardiac arrest in special circumstances (hipotermia acidental e resgate em avalanche). Resuscitation, 2021; 161: 152–219.",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(21)00064-2/fulltext"
+    },
+    {
+      "id": "ZAFR2021",
+      "ref": "Paal P. et al. Accidental Hypothermia: 2021 Update (sistema suíço revisado, colapso de resgate, técnicas de reaquecimento). International Journal of Environmental Research and Public Health, 2022; 19(1): 501.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744717/"
+    },
+    {
+      "id": "TBMED508",
+      "ref": "TB MED 508 – Prevention, Treatment, and Management of Cold Weather Injuries. Headquarters, Department of the Army (EUA), 9 de fevereiro de 2026.",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf"
+    },
+    {
+      "id": "CBPR",
+      "ref": "Manual do Atendimento Pré-Hospitalar – SIATE/Corpo de Bombeiros do Paraná, Capítulo 21: Queimaduras e Emergências Produzidas por Frio Ambiental (seção 4.2, Hipotermia).",
+      "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2018-12/QueimadurasporFriu.pdf"
+    },
+    {
+      "id": "SAMUSP",
+      "ref": "SAMU 192 São Paulo. POP 042 – Hipotermia. Intervenções em Atendimento Pré-Hospitalar em SBV e SBV-E, versão 09, 2026.",
+      "url": "https://docs.bvsalud.org/multimedia/2026/03/15855/manual-sbv-sbv-e-2026-versao-final.pdf"
+    },
+    {
+      "id": "CSBC",
+      "ref": "Canadian Safe Boating Council. 1-10-1 Principle (fases da imersão em água fria).",
+      "url": "https://csbc.ca/1-10-1-principle/"
+    },
+    {
+      "id": "WMSFROST",
+      "ref": "Resumo das diretrizes atualizadas da Wilderness Medical Society sobre doenças relacionadas à altitude e ao frio, incluindo geladura e soterramento por avalanche: “What Is New in Altitude- and Cold-Related Illnesses of Travel: Appraisal and Summary of the Updated Guidelines from the Wilderness Medical Society”. International Journal of Environmental Research and Public Health, 2025; 22(2): 284.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11855094/"
+    }
+  ],
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Definição",
+      "pergunta": "A hipotermia acidental é definida como a queda não intencional da temperatura central do corpo para:",
+      "alternativas": [
+        "35 °C ou menos",
+        "36 °C ou menos",
+        "37 °C ou menos",
+        "32 °C ou menos"
+      ],
+      "correta": 0,
+      "explicacao": "A hipotermia acidental é a queda não intencional da temperatura central para 35 °C ou menos. A temperatura central normal fica perto de 37 °C.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508",
+        "SAMUSP"
+      ]
+    },
+    {
+      "id": 2,
+      "tema": "Classificação por temperatura",
+      "pergunta": "Pela classificação por temperatura central, a hipotermia é considerada moderada quando a temperatura está:",
+      "alternativas": [
+        "Entre 35 e 32 °C",
+        "Entre 32 e 28 °C",
+        "Abaixo de 28 °C",
+        "Entre 37 e 35 °C"
+      ],
+      "correta": 1,
+      "explicacao": "A classificação mais usada divide a hipotermia em leve (35 a 32 °C), moderada (32 a 28 °C) e grave (abaixo de 28 °C).",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 3,
+      "tema": "Sistema suíço – HT I",
+      "pergunta": "No sistema suíço de classificação da hipotermia, o estágio HT I (leve) corresponde à vítima que está:",
+      "alternativas": [
+        "Inconsciente, mas com sinais vitais",
+        "Com a consciência alterada e sem tremer",
+        "Consciente e tremendo",
+        "Em morte aparente, sem sinais vitais"
+      ],
+      "correta": 2,
+      "explicacao": "No HT I a vítima está consciente e tremendo, com temperatura central estimada entre 35 e 32 °C. Os tremores são uma forma de o corpo produzir calor.",
+      "fontes": [
+        "WMS2019",
+        "ZAFR2021",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 4,
+      "tema": "Sistema suíço – HT II",
+      "pergunta": "No sistema suíço revisado, o estágio HT II (moderado) é caracterizado por:",
+      "alternativas": [
+        "Consciência normal, com tremores",
+        "Ausência de sinais vitais",
+        "Inconsciência, com sinais vitais presentes",
+        "Consciência alterada, podendo ainda tremer ou não"
+      ],
+      "correta": 3,
+      "explicacao": "No HT II a consciência está alterada, e a vítima pode ainda estar tremendo ou não. A temperatura central estimada fica abaixo de 32 °C até 28 °C. Por isso, uma vítima que treme mas está confusa ou sonolenta deve ser tratada como hipotermia moderada, e não leve.",
+      "fontes": [
+        "ZAFR2021",
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 5,
+      "tema": "Tremores",
+      "pergunta": "O que acontece com os tremores à medida que a hipotermia se agrava?",
+      "alternativas": [
+        "Ficam cada vez mais fortes até a vítima perder a consciência",
+        "Costumam ficar menos eficazes abaixo de 32 °C e geralmente cessam por volta de 30 °C",
+        "Param logo no início, ainda acima de 35 °C",
+        "Só aparecem quando a temperatura central cai abaixo de 28 °C"
+      ],
+      "correta": 1,
+      "explicacao": "Os tremores aumentam a produção de calor, mas ficam menos eficazes com o resfriamento e geralmente cessam por volta de 30 °C, embora possam continuar perto de 31 °C. Quando os tremores param, a temperatura cai mais rápido.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 6,
+      "tema": "Sistema suíço – HT III e HT IV",
+      "pergunta": "No sistema suíço, qual é a diferença entre o HT III e o HT IV?",
+      "alternativas": [
+        "No HT III a vítima está consciente; no HT IV, inconsciente",
+        "Os dois estágios têm os mesmos sinais e só mudam de nome",
+        "No HT III a vítima está inconsciente, mas tem sinais vitais; no HT IV há morte aparente, sem sinais vitais",
+        "O HT IV indica morte confirmada e irreversível"
+      ],
+      "correta": 2,
+      "explicacao": "No HT III a vítima está inconsciente, mas ainda apresenta sinais vitais (em geral abaixo de 28 °C). No HT IV há morte aparente, sem sinais vitais detectáveis (classicamente abaixo de 24 °C), o que não significa que a vítima esteja morta.",
+      "fontes": [
+        "ZAFR2021",
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 7,
+      "tema": "Fatores de risco",
+      "pergunta": "Qual destas situações aumenta a perda de calor do corpo e o risco de hipotermia?",
+      "alternativas": [
+        "Roupa molhada e exposição ao vento",
+        "Roupa seca e local protegido do vento",
+        "Isolamento entre o corpo e o chão frio",
+        "Várias camadas de roupa seca"
+      ],
+      "correta": 0,
+      "explicacao": "A roupa molhada perde grande parte do isolamento e aumenta a perda de calor, e o vento aumenta a perda por convecção. Por isso, manter-se seco e protegido do vento é uma das principais formas de prevenção.",
+      "fontes": [
+        "TBMED508",
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 8,
+      "tema": "Fatores de risco – imersão e álcool",
+      "pergunta": "Por que a imersão em água fria e o consumo de álcool aumentam o risco de hipotermia?",
+      "alternativas": [
+        "Porque nenhum dos dois interfere na perda de calor",
+        "Porque os dois aumentam a produção de calor pelo corpo",
+        "Porque o álcool aquece o sangue e a água impede a evaporação",
+        "Porque a água conduz calor muito mais rápido que o ar, e o álcool dilata os vasos da pele, aumentando a perda de calor"
+      ],
+      "correta": 3,
+      "explicacao": "A água conduz calor cerca de 25 vezes mais rápido que o ar. O álcool dá uma sensação de calor, mas dilata os vasos da pele, aumenta a perda de calor e prejudica o julgamento e a percepção do frio.",
+      "fontes": [
+        "TBMED508",
+        "CBPR"
+      ]
+    },
+    {
+      "id": 9,
+      "tema": "Fatores de risco – idade",
+      "pergunta": "Quais grupos estão entre os mais propensos a desenvolver hipotermia?",
+      "alternativas": [
+        "Somente adultos jovens e saudáveis",
+        "Apenas pessoas com febre",
+        "Crianças, principalmente recém-nascidas, e idosos",
+        "Apenas quem pratica exercícios intensos"
+      ],
+      "correta": 2,
+      "explicacao": "Crianças, principalmente recém-nascidas, e idosos estão entre os grupos mais propensos à hipotermia. Crianças e pessoas pequenas perdem calor com mais facilidade porque têm grande superfície corporal em relação ao peso.",
+      "fontes": [
+        "CBPR",
+        "SAMUSP",
+        "ZAFR2021"
+      ]
+    },
+    {
+      "id": 10,
+      "tema": "Mecanismos de perda de calor – condução",
+      "pergunta": "A perda de calor pelo contato direto do corpo com uma superfície fria, como o chão, é chamada de:",
+      "alternativas": [
+        "Condução",
+        "Radiação",
+        "Convecção",
+        "Evaporação"
+      ],
+      "correta": 0,
+      "explicacao": "Condução é a transferência direta de calor entre objetos em contato que estão em temperaturas diferentes. Por isso é importante isolar a vítima do chão.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 11,
+      "tema": "Mecanismos de perda de calor – convecção",
+      "pergunta": "A perda de calor causada pelo movimento do ar ou da água ao redor do corpo, como o vento, é chamada de:",
+      "alternativas": [
+        "Condução",
+        "Convecção",
+        "Radiação",
+        "Evaporação"
+      ],
+      "correta": 1,
+      "explicacao": "Convecção é a transferência de calor para um gás ou líquido em movimento. Quanto mais forte o vento ou a correnteza, maior a perda de calor; por isso se usa uma camada corta-vento.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 12,
+      "tema": "Mecanismos de perda de calor – radiação e evaporação",
+      "pergunta": "Qual alternativa descreve corretamente a radiação e a evaporação como formas de perda de calor?",
+      "alternativas": [
+        "Radiação é o contato com o chão frio; evaporação é a ação do vento",
+        "Nenhuma das duas retira calor do corpo",
+        "As duas só acontecem dentro da água",
+        "Radiação é a troca de calor por energia entre o corpo e o ambiente ao redor; evaporação é a perda de calor quando um líquido vira vapor, como no suor e na respiração"
+      ],
+      "correta": 3,
+      "explicacao": "Na radiação, o corpo perde calor para objetos e superfícies ao redor que estão mais frios, sem precisar de contato. Na evaporação, o calor se perde quando a água do suor, da roupa molhada ou da respiração vira vapor.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 13,
+      "tema": "Primeiros socorros",
+      "pergunta": "Depois de garantir a segurança da cena, qual é um dos primeiros cuidados com a vítima de hipotermia?",
+      "alternativas": [
+        "Deixá-la no local frio até ela se acostumar",
+        "Fazê-la correr para se aquecer",
+        "Retirá-la do frio e protegê-la de novas perdas de calor",
+        "Dar a ela uma bebida alcoólica"
+      ],
+      "correta": 2,
+      "explicacao": "O atendimento começa pela segurança dos socorristas. Em seguida, o objetivo é impedir que a temperatura da vítima continue caindo: retirá-la do frio, do vento e da umidade e protegê-la com abrigo e isolamento.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508",
+        "CBPR"
+      ]
+    },
+    {
+      "id": 14,
+      "tema": "Primeiros socorros – roupas e chão",
+      "pergunta": "Em relação às roupas molhadas e ao contato com o chão, o cuidado correto é:",
+      "alternativas": [
+        "Manter as roupas molhadas e deitar a vítima diretamente no chão",
+        "Retirar as roupas molhadas, de preferência cortando-as, e isolar a vítima do chão",
+        "Molhar mais as roupas para estimular a circulação",
+        "Fazer a vítima caminhar descalça para ativar a circulação"
+      ],
+      "correta": 1,
+      "explicacao": "As roupas molhadas devem ser retiradas, de preferência cortadas para evitar movimentos, quando a vítima já estiver protegida do frio, e trocadas por isolamento seco. Também é preciso isolar a vítima do chão, por exemplo com colchonete, galhos ou folhas, para reduzir a perda de calor por condução.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508",
+        "SAMUSP"
+      ]
+    },
+    {
+      "id": 15,
+      "tema": "Primeiros socorros – manuseio",
+      "pergunta": "Como deve ser o manuseio de uma vítima com hipotermia moderada ou grave?",
+      "alternativas": [
+        "Na horizontal e com delicadeza, sem movimentos bruscos",
+        "Em pé, caminhando, com movimentos rápidos",
+        "Sentada, sendo sacudida para estimular a circulação",
+        "Carregada de cabeça para baixo"
+      ],
+      "correta": 0,
+      "explicacao": "A vítima deve ser mantida na horizontal e manuseada com delicadeza, evitando principalmente movimentos dos braços e das pernas. Movimentos bruscos e a posição em pé podem levar sangue frio das extremidades ao coração e provocar arritmias graves.",
+      "fontes": [
+        "WMS2019",
+        "SAMUSP",
+        "CBPR"
+      ]
+    },
+    {
+      "id": 16,
+      "tema": "Primeiros socorros – bebidas",
+      "pergunta": "Quando é adequado oferecer bebida morna e açucarada a uma pessoa com frio ou hipotermia leve?",
+      "alternativas": [
+        "Sempre, mesmo se estiver inconsciente",
+        "Nunca, em nenhuma situação",
+        "Apenas se estiver em parada cardíaca",
+        "Somente se estiver consciente e conseguir engolir"
+      ],
+      "correta": 3,
+      "explicacao": "A pessoa alerta, que treme e não corre risco de aspirar pode receber líquidos ou alimentos ricos em carboidratos; eles podem estar mornos, mas não quentes a ponto de queimar. Bebidas mornas e açucaradas devem ser dadas com supervisão e nunca a quem está inconsciente ou não consegue engolir.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 17,
+      "tema": "O que não fazer – esfregar",
+      "pergunta": "O que NÃO se deve fazer com os braços e as pernas de uma vítima de hipotermia?",
+      "alternativas": [
+        "Esfregá-los ou massageá-los para “ativar a circulação”",
+        "Mantê-los protegidos do frio",
+        "Cobri-los com roupa seca",
+        "Evitar movimentos bruscos"
+      ],
+      "correta": 0,
+      "explicacao": "Não se deve massagear as extremidades. Esfregar ou movimentar os membros aumenta o fluxo de sangue para as partes frias do corpo e o retorno de sangue frio ao centro, o que pode piorar o resfriamento e favorecer arritmias.",
+      "fontes": [
+        "SAMUSP",
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 18,
+      "tema": "O que não fazer – álcool",
+      "pergunta": "Por que não se deve dar bebida alcoólica a uma vítima de hipotermia?",
+      "alternativas": [
+        "Porque o álcool aumenta a produção de calor e causa suor excessivo",
+        "Porque o álcool é indicado apenas para reaquecer vítimas graves",
+        "Porque o álcool dilata os vasos da pele, aumenta a perda de calor e prejudica o julgamento",
+        "Porque o álcool impede a evaporação do suor"
+      ],
+      "correta": 2,
+      "explicacao": "O manual do Corpo de Bombeiros do Paraná orienta não dar bebidas alcoólicas à vítima. O álcool dilata os vasos da pele, aumenta a perda de calor e pode prejudicar os tremores e o julgamento.",
+      "fontes": [
+        "CBPR",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 19,
+      "tema": "O que não fazer – banho quente",
+      "pergunta": "Sobre o uso de banho ou chuveiro quente para reaquecer uma vítima de hipotermia:",
+      "alternativas": [
+        "É a melhor forma de reaquecer qualquer vítima",
+        "Não deve ser usado no reaquecimento inicial, mesmo que a hipotermia pareça leve",
+        "É indicado principalmente nos casos graves",
+        "Substitui o isolamento térmico"
+      ],
+      "correta": 1,
+      "explicacao": "O banho ou chuveiro quente aumenta muito o fluxo de sangue para a pele e os membros, o que piora a queda da temperatura central após o resgate (afterdrop) e pode causar queda de pressão e colapso. Por isso não deve ser usado no reaquecimento inicial.",
+      "fontes": [
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 20,
+      "tema": "Afterdrop",
+      "pergunta": "O que é o afterdrop?",
+      "alternativas": [
+        "A queda da temperatura do ambiente depois do resgate",
+        "A perda de consciência causada pelo susto do resgate",
+        "O aumento rápido da temperatura central logo após o resgate",
+        "A continuação da queda da temperatura central mesmo depois de a vítima ser retirada do frio"
+      ],
+      "correta": 3,
+      "explicacao": "Afterdrop é a continuação do resfriamento central depois que a vítima sai do frio. Acontece principalmente quando o sangue frio das extremidades e da pele volta ao centro do corpo, por isso se evitam movimentos e o aquecimento dos membros.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508",
+        "ZAFR2021"
+      ]
+    },
+    {
+      "id": 21,
+      "tema": "Colapso de resgate",
+      "pergunta": "O que é o colapso de resgate (rescue collapse)?",
+      "alternativas": [
+        "A falha do equipamento usado no resgate",
+        "O colapso da circulação durante a retirada ou o transporte da vítima hipotérmica, que pode chegar à parada cardíaca",
+        "A recuperação imediata da consciência após o aquecimento",
+        "Uma lesão da pele causada pelo frio"
+      ],
+      "correta": 1,
+      "explicacao": "O colapso de resgate é o colapso da circulação durante a retirada ou a transferência da vítima hipotérmica, muitas vezes provocado por movimentos bruscos. Por isso, movimentos repentinos e exercícios logo após o resgate devem ser evitados.",
+      "fontes": [
+        "ZAFR2021",
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 22,
+      "tema": "Colapso perirresgate",
+      "pergunta": "O colapso perirresgate (circumrescue collapse), em vítimas de imersão em água fria, acontece:",
+      "alternativas": [
+        "Pouco antes, durante ou logo depois de a vítima ser retirada da água",
+        "Somente vários dias depois do resgate",
+        "Apenas em água morna",
+        "Somente se a vítima estiver correndo"
+      ],
+      "correta": 0,
+      "explicacao": "É a tontura, o colapso, o desmaio ou a morte súbita que pode ocorrer em vítimas de imersão em água fria pouco antes, durante ou logo após a retirada da água. Por isso, sempre que possível, a vítima deve ser retirada na horizontal e sem fazer esforço.",
+      "fontes": [
+        "WMS2019"
+      ]
+    },
+    {
+      "id": 23,
+      "tema": "Parada cardíaca hipotérmica",
+      "pergunta": "Sobre uma vítima hipotérmica que parece morta, qual frase resume a conduta?",
+      "alternativas": [
+        "Se estiver fria e sem pulso, já pode ser declarada morta",
+        "Pupilas dilatadas e fixas confirmam a morte na hipotermia",
+        "Ninguém está morto até estar quente e morto",
+        "A rigidez do corpo sempre impede a reanimação"
+      ],
+      "correta": 2,
+      "explicacao": "Na hipotermia, sinais como pupilas fixas e dilatadas, rigidez aparente e manchas na pele não servem para confirmar a morte, e o frio protege o cérebro, permitindo recuperações mesmo após paradas prolongadas. Por isso, a vítima só é considerada morta depois de reaquecida, salvo lesões obviamente fatais ou tórax rígido demais para as compressões.",
+      "fontes": [
+        "WMS2019",
+        "TBMED508",
+        "CBPR",
+        "SAMUSP"
+      ]
+    },
+    {
+      "id": 24,
+      "tema": "Parada cardíaca hipotérmica – pulso",
+      "pergunta": "Antes de iniciar a RCP em uma vítima hipotérmica sem sinais de vida aparentes, deve-se:",
+      "alternativas": [
+        "Verificar o pulso por no máximo 5 segundos",
+        "Aguardar 10 minutos antes de qualquer avaliação",
+        "Começar as compressões imediatamente, sem avaliar",
+        "Procurar o pulso e sinais de vida por até 1 minuto"
+      ],
+      "correta": 3,
+      "explicacao": "Na hipotermia, o pulso pode estar muito lento e fraco, e a respiração muito lenta e superficial. Recomenda-se procurar o pulso e os sinais de vida por até 1 minuto antes de iniciar a RCP, pois compressões em quem ainda tem pulso podem provocar arritmias.",
+      "fontes": [
+        "WMS2019",
+        "ERC2021",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 25,
+      "tema": "Parada cardíaca hipotérmica – RCP",
+      "pergunta": "Na parada cardíaca por hipotermia, a frequência das compressões torácicas e das ventilações:",
+      "alternativas": [
+        "Deve ser a mesma usada na RCP de pessoas com temperatura normal",
+        "Deve ser a metade da usada em pessoas com temperatura normal",
+        "Deve ser o dobro da usada em pessoas com temperatura normal",
+        "Não importa, pois não se fazem compressões na hipotermia"
+      ],
+      "correta": 0,
+      "explicacao": "Segundo o Conselho Europeu de Ressuscitação, a frequência das compressões e das ventilações não deve ser diferente da RCP em pessoas com temperatura normal. A RCP pode precisar ser mantida por tempo prolongado, até a vítima ser reaquecida.",
+      "fontes": [
+        "ERC2021",
+        "WMS2019",
+        "CBPR"
+      ]
+    },
+    {
+      "id": 26,
+      "tema": "Imersão – regra 1-10-1",
+      "pergunta": "Na regra 1-10-1 da imersão em água fria, o primeiro “1” representa:",
+      "alternativas": [
+        "Cerca de 1 hora até a inconsciência por hipotermia",
+        "Cerca de 1 minuto de choque térmico, com um suspiro súbito e respiração acelerada",
+        "Cerca de 1 dia até surgirem os primeiros sintomas",
+        "Cerca de 1 segundo de tremores"
+      ],
+      "correta": 1,
+      "explicacao": "O primeiro minuto é o choque térmico: um suspiro profundo e súbito, seguido de respiração muito acelerada, com risco de engolir água. Nos 10 minutos seguintes vem a incapacitação pelo frio, com perda do uso eficaz de mãos, braços e pernas, e em cerca de 1 hora pode haver inconsciência por hipotermia.",
+      "fontes": [
+        "CSBC",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 27,
+      "tema": "Geladura x hipotermia",
+      "pergunta": "Qual é a diferença entre geladura (frostbite) e hipotermia?",
+      "alternativas": [
+        "São o mesmo problema e recebem o mesmo tratamento",
+        "A hipotermia afeta apenas os dedos das mãos e dos pés",
+        "A geladura é uma lesão localizada pelo congelamento dos tecidos; a hipotermia é o resfriamento geral do corpo",
+        "A geladura só acontece quando a temperatura central cai abaixo de 28 °C"
+      ],
+      "correta": 2,
+      "explicacao": "A geladura é o congelamento dos tecidos em partes do corpo, principalmente dedos, mãos, pés, face e orelhas. A hipotermia é a queda da temperatura central do corpo como um todo. As duas podem ocorrer juntas, e no atendimento de campo é mais importante prevenir a hipotermia do que reaquecer rapidamente uma geladura.",
+      "fontes": [
+        "CBPR",
+        "TBMED508"
+      ]
+    },
+    {
+      "id": 28,
+      "tema": "Situações extremas – avalanche",
+      "pergunta": "Em uma vítima soterrada por avalanche, além da hipotermia, qual é o principal risco?",
+      "alternativas": [
+        "Insolação",
+        "Desidratação por calor excessivo",
+        "Queimadura pelo calor da neve",
+        "Asfixia, principalmente se não houver uma bolsa de ar junto ao rosto"
+      ],
+      "correta": 3,
+      "explicacao": "No soterramento por avalanche, a falta de ar pode levar à asfixia; por isso se recomenda criar uma bolsa de ar cobrindo a boca e o nariz. O Conselho Europeu de Ressuscitação lembra que a falta de oxigênio é a causa mais provável da parada cardíaca nessas vítimas, e orienta começar a RCP com cinco ventilações.",
+      "fontes": [
+        "ERC2021",
+        "WMSFROST",
+        "ZAFR2021"
+      ]
+    },
+    {
+      "id": 29,
+      "tema": "Transporte e destino",
+      "pergunta": "Para onde deve ser levada, de preferência, uma vítima em parada cardíaca por hipotermia?",
+      "alternativas": [
+        "Para casa, desde que esteja respirando devagar",
+        "Para qualquer lugar, sem necessidade de reaquecimento",
+        "Diretamente para um centro com suporte de vida extracorpóreo, como a ECMO, quando possível",
+        "A vítima hipotérmica não deve ser transportada"
+      ],
+      "correta": 2,
+      "explicacao": "Vítimas hipotérmicas em parada cardíaca devem, idealmente, ser levadas diretamente a um centro com suporte de vida extracorpóreo (ECLS), com RCP contínua durante o transporte. A ECMO é o método preferido de reaquecimento na parada cardíaca por hipotermia.",
+      "fontes": [
+        "ERC2021",
+        "WMS2019",
+        "ZAFR2021"
+      ]
+    },
+    {
+      "id": 30,
+      "tema": "Métodos de reaquecimento",
+      "pergunta": "Como são classificados os métodos de reaquecimento na hipotermia?",
+      "alternativas": [
+        "Passivo, externo ativo e interno ativo",
+        "Apenas massagem dos membros e bebida alcoólica",
+        "Somente banho quente e exercício intenso",
+        "Apenas medicamentos e oxigênio"
+      ],
+      "correta": 0,
+      "explicacao": "O reaquecimento passivo protege contra novas perdas de calor e deixa o próprio corpo se reaquecer, por exemplo com isolamento e tremores. O externo ativo aplica calor por fora, como mantas térmicas e ar aquecido forçado. O interno ativo leva calor ao interior do corpo e inclui a ECMO, usada nos casos graves e na parada cardíaca.",
+      "fontes": [
+        "ZAFR2021",
+        "WMS2019",
+        "ERC2021"
+      ]
+    }
+  ]
+}
