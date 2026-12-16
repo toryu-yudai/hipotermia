@@ -2,7 +2,7 @@
 
 Material de estudo sobre hipotermia, feito para o curso do **Sgt. Israel Pinheiro**. Não é uma avaliação: o aluno estuda no próprio ritmo e pode refazer quando quiser.
 
-**App:** https://hipotermia.onrender.com
+**App:** https://hipotermia-97l4.onrender.com
 
 ## Como funciona
 

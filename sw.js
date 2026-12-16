@@ -6,6 +6,7 @@ var ARQUIVOS = [
   "./style.css",
   "./app.js",
   "./perguntas.json",
+  "./manifest.json",
   "./manifest.webmanifest",
   "./icon.svg",
   "./icons/icon-192.png",
