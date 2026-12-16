@@ -77,6 +77,11 @@ button { font: inherit; }
 .btn-texto { background: transparent; color: var(--azul); text-decoration: underline; min-height: 44px; }
 .btn-instalar { background: var(--azul-claro); color: var(--azul-escuro); border: 1px solid var(--borda); min-height: 44px; }
 .rodape { text-align: center; margin-top: 8px; }
+.creditos-rodape { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--borda); color: var(--texto-suave); font-size: 0.9rem; line-height: 1.45; }
+.creditos-rodape p { margin: 2px 0; }
+.rodape-nome { font-weight: 600; color: #2d4a66; font-size: 0.98rem; }
+.rodape-links a { color: var(--azul); text-decoration: underline; }
+.rodape-aviso { font-size: 0.8rem; color: #5c7690; margin-top: 6px !important; }
 .link { background: none; border: none; color: var(--azul); text-decoration: underline; font-size: 1rem; padding: 10px; cursor: pointer; }
 
 /* Quiz */
@@ -152,3 +157,5 @@ button { font: inherit; }
 @media (min-width: 600px) {
   .pergunta { font-size: 1.3rem; }
 }
+
+.link-discreto { font-size: 0.82rem; color: #5c7690; padding: 6px; }

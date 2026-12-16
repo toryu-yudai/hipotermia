@@ -1,5 +1,5 @@
 /* Service worker do app Hipotermia: guarda o app para funcionar offline. */
-var VERSAO = "hipotermia-v1";
+var VERSAO = "hipotermia-v2";
 var ARQUIVOS = [
   "./",
   "./index.html",
